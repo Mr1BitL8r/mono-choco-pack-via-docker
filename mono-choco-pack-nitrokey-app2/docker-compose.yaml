@@ -1,0 +1,4 @@
+services:
+  man:
+    build: .
+    image: mr1bitl8r/mono-choco-pack-nitrokey-app2
