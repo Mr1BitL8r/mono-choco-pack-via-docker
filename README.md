@@ -13,3 +13,9 @@ Inside of each folder there are files for
 ## Important
 1. It is necessary to **adjust** the usual **Chocolatey files**
 2. And also the **Dockerfile** (version number)!
+
+
+
+# WARNING
+When I tried to build the "**mono-choco**" Docker **container image** (from https://github.com/Linuturk/mono-choco) myself, it could **NOT be built** anymore due to outdated Linux Debian Buster used by the Mono base container image! ###
+--> apt-get update and install "wget tar gzip" does **NOT** work!
